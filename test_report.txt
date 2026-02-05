@@ -1,0 +1,23 @@
+================================================================================
+JOB POSITION: Developer
+REQUIRED SKILLS: python, laravel
+MINIMUM EXPERIENCE: 2 years
+EDUCATION: Bachelors in Computer Science
+================================================================================
+
+--------------------------------------------------------------------------------
+RESUME #1: test_resume.docx
+NAME: John Doe
+Email
+EMAIL: john@example.com
+PHONE: 123-456-7890
+
+SKILLS:
+- Found: Python, Laravel, SQL
+- Matches: Python, Laravel
+- Match Score: 100.0%
+
+EXPERIENCE: ✓ 3 years
+EDUCATION: ✓ Level, ✓ Field
+
+OVERALL MATCH: ✓
