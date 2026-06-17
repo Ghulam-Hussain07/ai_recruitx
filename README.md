@@ -1,3 +1,78 @@
+# AI RecruitX - Intelligent Candidate Screening & Dynamic ATS Platform
+
+AI RecruitX is a functional, end-to-end Applicant Tracking System (ATS) built to automate the enterprise recruitment pipeline. The platform allows recruiters to dynamically generate unique Job IDs, host shareable application links, securely isolate applicant documents, and leverage Python-driven linguistic filtering to automate candidate selection and notifications.
+
+---
+
+## 🚀 Core Application Workflow
+
+* **Dynamic Job Creation & Routing:** Recruiters can provision new job openings, generating a unique Job ID and a dedicated application link shareable across external networks.
+* **Automated Asset Isolation:** Incoming candidate resumes are dynamically parsed and routed into dedicated, Job-ID-specific directory structures to maintain clean data organization.
+* **Time-Gated Compliance:** Built-in expiration logic automatically deactivates the "Apply" interface the moment a specific job deadline passes.
+* **Algorithmic Selection & Filtering:** Evaluates candidate profiles against custom rules and criteria defined by the recruiter during initial job creation.
+* **Automated Transactional Communication:** Integrates automated mailing layers to instantly notify shortlisted candidates of upcoming interview schedules.
+
+---
+
+## 🛠️ Data Pipeline & Architecture
+
+To ensure seamless, secure communication between the PHP ecosystem and the Python processing layer on `localhost`, the application implements an optimized data translation pipeline:
+
+* **Laravel Backend:** Manages relational database routing, time-gated frontend states, directory generation, and core system business logic.
+* **Base64 JSON Pipeline:** Data is serialized into JSON arrays and safely encoded into Base64 formats before cross-server transmission. This prevents character truncation or parsing errors when dealing with raw resume text payloads.
+* **Python Microservice:** Decodes incoming Base64 JSON streams and feeds the normalized textual data into **SpaCy (NLP Library)** for semantic analysis, matching keywords against recruiter-defined parameters.
+* **MySQL Database:** Anchors the data layer, mapping job criteria, candidate profiles, and application statuses.
+
+---
+
+## ⚙️ Local Development Setup
+
+Ensure you have a local environment manager (such as XAMPP or Laragon) running before deployment.
+
+### Prerequisites
+* PHP >= 8.2
+* Composer
+* Python 3.10+
+* MySQL (via XAMPP / Localhost)
+
+### Installation Steps
+
+1. **Clone the Repository:**
+```bash
+   git clone [https://github.com/Ghulam-Hussain07/ai_recruitx.git](https://github.com/Ghulam-Hussain07/ai_recruitx.git)
+   cd ai_recruitx
+Backend Configuration (Laravel):
+
+Bash
+   composer install
+   cp .env.example .env
+   php artisan key:generate
+Configure your database settings in your local .env file.
+
+Database Migration:
+
+Bash
+   php artisan migrate
+Initialize Local Servers:
+
+Launch Apache and MySQL via the XAMPP Control Panel.
+
+Serve the application:
+
+Bash
+   php artisan serve
+💡 Engineering Methodology
+This project utilizes an AI-assisted development workflow. The core system architecture, database relationships, and cross-language API communications were designed and orchestrated leveraging advanced Large Language Models (LLMs) and developer agents, prioritizing systems integration, clean modular code, and rapid delivery.
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
